@@ -239,6 +239,9 @@ fn save_piece(piece_index: usize, data: &[u8]) -> Result<(), String> {
        }
     
 
+    //peer functions enable downloading unto device
+
+
 
 #[tokio::main]
 async fn main() {
